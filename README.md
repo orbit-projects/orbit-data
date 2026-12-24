@@ -9,8 +9,10 @@ provider-neutral SQL contract and implements repositories and unit-of-work behav
 adapters such as `orbit-sql-sqlite`, `orbit-sql-mysql`, and `orbit-sql-postgres` supply connections
 without changing repository-facing APIs.
 
+From the Orbit workspace root, install the package with:
+
 ```bash
-pip install orbit-data
+python -m pip install -e ./orbit-data
 ```
 
 Install `orbit-sql` plus a provider package when an application needs SQL. The SQL capability may
