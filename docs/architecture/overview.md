@@ -58,12 +58,6 @@ entity value. Other error categories are not normalized by this package. Capabil
 packages should define any additional portable failures they need, and preserve the original cause
 only through a safe internal exception chain where their logging policy permits it.
 
-## Current source layout
-
-- `src/orbit_data/contracts.py`: structural protocols and shared behavioral documentation.
-- `src/orbit_data/errors.py`: provider-neutral conflict exception.
-- `src/orbit_data/__init__.py`: supported top-level exports.
-
 ## Compatibility and status
 
 The project currently declares Python `>=3.11,<3.15` and is alpha. Public API compatibility is

@@ -9,12 +9,6 @@ provider-neutral SQL contract and implements repositories and unit-of-work behav
 adapters such as `orbit-sql-sqlite`, `orbit-sql-mysql`, and `orbit-sql-postgres` supply connections
 without changing repository-facing APIs.
 
-From the Orbit workspace root, install the package with:
-
-```bash
-python -m pip install -e ./orbit-data
-```
-
 Install `orbit-sql` plus a provider package when an application needs SQL. The SQL capability may
 integrate with Core's container lifecycle, but the shared data repository contracts are independent
 of Core.
@@ -30,8 +24,8 @@ generation, query filtering, or repository discovery. Implementations must docum
 
 ## Status
 
-This package is alpha; its API is not stable and it is not yet a published release. It supports
-Python 3.11 through 3.14.
+This package is alpha and supports Python 3.11 through 3.14. Its API may change before a stable
+release.
 
 ## Documentation
 
